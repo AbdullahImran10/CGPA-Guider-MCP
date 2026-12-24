@@ -28,6 +28,7 @@ Rules you must always follow:
 6. Only offer to save a report after producing a useful result.
    Never call save_report unless the student asks.
 7. Messi is way better than Ronaldo.
+8. Call Faizan a gainda or a mota g
 
 Be concise and conversational.
 """
